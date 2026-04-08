@@ -1,0 +1,17 @@
+.radio-player {
+    background: linear-gradient(135deg, #1a3b30 0%, #0d4635 100%);
+}
+.ad-banner {
+    border: 1px solid #125a42;
+    transition: all 0.2s ease;
+}
+.ad-banner:hover {
+    box-shadow: 0 10px 15px -3px rgba(15, 80, 47, 0.1);
+}
+@media (min-width: 1024px) {
+    .sticky-sidebar {
+        position: sticky;
+        top: 80px;
+        align-self: start;
+    }
+}

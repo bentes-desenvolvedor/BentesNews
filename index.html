@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bentes News | Notícias e Música 24h</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <!-- TOPO COM LOGO E REDES SOCIAIS -->
+    <div class="bg-white border-b shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex flex-wrap justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-microphone-alt text-3xl text-blue-700"></i>
+                <span class="text-2xl font-bold text-gray-800">Bentes<span class="text-blue-600">News</span></span>
+                <span class="hidden md:inline text-xs bg-gray-200 text-gray-700 px-2 py-1 rounded-full ml-3">24h no ar</span>
+            </div>
+            <div class="flex space-x-4">
+                <a href="#" class="text-gray-500 hover:text-blue-600"><i class="fab fa-facebook-f text-xl"></i></a>
+                <a href="#" class="text-gray-500 hover:text-blue-600"><i class="fab fa-instagram text-xl"></i></a>
+                <a href="#" class="text-gray-500 hover:text-blue-600"><i class="fab fa-whatsapp text-xl"></i></a>
+                <a href="#" class="text-gray-500 hover:text-blue-600"><i class="fab fa-youtube text-xl"></i></a>
+            </div>
+        </div>
+        <!-- MENU DE CATEGORIAS -->
+        <div class="border-t border-gray-200 bg-white">
+            <div class="container mx-auto px-4 overflow-x-auto whitespace-nowrap py-2 text-sm font-medium">
+                <a href="#" class="text-blue-600 border-b-2 border-blue-600 pb-1 mx-2">Início</a>
+                <a href="#" class="text-gray-600 hover:text-blue-600 mx-2">Política</a>
+                <a href="#" class="text-gray-600 hover:text-blue-600 mx-2">Tecnologia</a>
+                <a href="#" class="text-gray-600 hover:text-blue-600 mx-2">Setor</a>
+                <a href="#" class="text-gray-600 hover:text-blue-600 mx-2">Brasil</a>
+                <a href="#" class="text-gray-600 hover:text-blue-600 mx-2">Esportes</a>
+                <a href="#" class="text-gray-600 hover:text-blue-600 mx-2">Saúde</a>
+                <a href="#" class="text-gray-600 hover:text-blue-600 mx-2">Economia</a>
+                <a href="#" class="text-gray-600 hover:text-blue-600 mx-2">Anuncie</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mx-auto px-4 py-6">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- CONTEÚDO PRINCIPAL (NOTÍCIAS) -->
+            <div class="lg:w-2/3">
+                <!-- DESTAQUE PRINCIPAL -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden mb-8">
+                    <img src="https://picsum.photos/id/104/800/400" alt="Destaque" class="w-full h-64 object-cover">
+                    <div class="p-5">
+                        <span class="text-xs font-semibold text-blue-600 bg-blue-100 px-2 py-1 rounded-full">Destaque</span>
+                        <h2 class="text-2xl md:text-3xl font-bold mt-2">Governo anuncia novo pacote de investimentos para a região</h2>
+                        <p class="text-gray-600 mt-2">Recursos serão aplicados em infraestrutura, saúde e geração de empregos. Cerimônia contou com a presença de autoridades estaduais e municipais.</p>
+                        <div class="flex items-center mt-4 text-sm text-gray-500">
+                            <i class="far fa-clock mr-1"></i> Há 2 horas
+                            <span class="mx-2">•</span>
+                            <i class="far fa-comment"></i> 12 comentários
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GRADE DE NOTÍCIAS (2 COLUNAS) -->
+                <div class="grid md:grid-cols-2 gap-6">
+                    <!-- Card 1 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                        <img src="https://picsum.photos/id/20/400/200" alt="Notícia" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <span class="text-xs text-blue-600 font-semibold">Política</span>
+                            <h3 class="text-lg font-bold mt-1">Prefeito anuncia reforma de praças e novos postos de saúde</h3>
+                            <p class="text-gray-600 text-sm mt-2">Obras devem começar ainda neste semestre e beneficiar mais de 10 bairros.</p>
+                            <div class="text-xs text-gray-400 mt-3"><i class="far fa-clock"></i> 5 horas atrás</div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                        <img src="https://picsum.photos/id/30/400/200" alt="Notícia" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <span class="text-xs text-blue-600 font-semibold">Economia</span>
+                            <h3 class="text-lg font-bold mt-1">Feira livre ganha novo espaço com 200 boxes e estacionamento</h3>
+                            <p class="text-gray-600 text-sm mt-2">Investimento de R$ 4,5 milhões promete organizar o comércio local.</p>
+                            <div class="text-xs text-gray-400 mt-3"><i class="far fa-clock"></i> Ontem</div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                        <img src="https://picsum.photos/id/42/400/200" alt="Notícia" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <span class="text-xs text-blue-600 font-semibold">Saúde</span>
+                            <h3 class="text-lg font-bold mt-1">Campanha de vacinação contra gripe é prorrogada até junho</h3>
+                            <p class="text-gray-600 text-sm mt-2">Público-alvo inclui idosos, crianças e profissionais da saúde.</p>
+                            <div class="text-xs text-gray-400 mt-3"><i class="far fa-clock"></i> Ontem</div>
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                        <img src="https://picsum.photos/id/66/400/200" alt="Notícia" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <span class="text-xs text-blue-600 font-semibold">Esportes</span>
+                            <h3 class="text-lg font-bold mt-1">Time local conquista vaga para final do campeonato estadual</h3>
+                            <p class="text-gray-600 text-sm mt-2">Partida decisiva será no próximo domingo, com expectativa de público recorde.</p>
+                            <div class="text-xs text-gray-400 mt-3"><i class="far fa-clock"></i> 2 dias atrás</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BANNER PUBLICITÁRIO ENTRE NOTÍCIAS -->
+                <div class="my-8 bg-gradient-to-r from-yellow-50 to-orange-50 border border-orange-200 rounded-xl p-4 text-center">
+                    <span class="text-xs text-gray-500 uppercase tracking-wide">Publicidade</span>
+                    <p class="font-bold text-lg">Seu anúncio aqui</p>
+                    <p class="text-sm">Destaque sua marca para milhares de visitantes</p>
+                    <a href="#pacotes" class="inline-block bg-orange-500 text-white px-6 py-2 rounded-full mt-2 text-sm hover:bg-orange-600">Anunciar agora</a>
+                </div>
+
+                <!-- MAIS NOTÍCIAS (LISTA) -->
+                <div class="space-y-4 mt-6">
+                    <h3 class="text-xl font-bold border-l-4 border-blue-600 pl-3">Últimas notícias</h3>
+                    <div class="bg-white rounded-lg shadow-sm p-4 flex gap-4">
+                        <img src="https://picsum.photos/id/26/100/100" class="w-16 h-16 object-cover rounded-lg">
+                        <div>
+                            <span class="text-xs text-blue-600">Brasil</span>
+                            <a href="#" class="font-bold hover:text-blue-600">Governo anuncia concurso público com 500 vagas para diversas áreas</a>
+                            <p class="text-xs text-gray-400 mt-1"><i class="far fa-clock"></i> 3 horas atrás</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-sm p-4 flex gap-4">
+                        <img src="https://picsum.photos/id/27/100/100" class="w-16 h-16 object-cover rounded-lg">
+                        <div>
+                            <span class="text-xs text-blue-600">Cultura</span>
+                            <a href="#" class="font-bold hover:text-blue-600">Festival de Música Sertaneja movimenta economia local</a>
+                            <p class="text-xs text-gray-400 mt-1"><i class="far fa-clock"></i> 5 horas atrás</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIDEBAR DIREITA (RÁDIO + PUBLICIDADE + PACOTES) -->
+            <div class="lg:w-1/3 sticky-sidebar space-y-6">
+                <!-- PLAYER DA RÁDIO -->
+                <div class="radio-player rounded-xl shadow-lg p-5 text-white">
+                    <div class="flex items-center justify-between mb-3">
+                        <h3 class="text-xl font-bold"><i class="fas fa-headphones mr-2"></i> Ao vivo</h3>
+                        <span class="bg-red-600 text-xs px-2 py-1 rounded-full animate-pulse">ON AIR</span>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-play-circle text-6xl mb-3 opacity-90"></i>
+                        <p class="text-lg font-medium">Sua Rádio Web 24h</p>
+                        <p class="text-sm text-gray-300">Música e informação o tempo todo</p>
+                        <!-- Substitua este bloco pelo embed real do seu provedor -->
+                        <div class="mt-4 bg-gray-800 rounded-lg p-3 text-sm">
+                            <i class="fas fa-music mr-1"></i> Tocando agora: <strong>Música exemplo</strong>
+                            <div class="w-full bg-gray-600 h-1 rounded-full mt-2"><div class="bg-blue-500 w-3/4 h-1 rounded-full"></div></div>
+                        </div>
+                        <p class="text-xs text-gray-400 mt-3">Player real disponível em breve</p>
+                    </div>
+                </div>
+
+                <!-- BANNER PUBLICIDADE 300x250 -->
+                <div class="ad-banner bg-white rounded-xl p-4 text-center">
+                    <span class="text-xs text-gray-400 uppercase">Espaço patrocinado</span>
+                    <div class="bg-gray-100 h-48 flex items-center justify-center mt-2 rounded-lg">
+                        <i class="fas fa-ad text-4xl text-gray-400"></i>
+                    </div>
+                    <p class="text-sm font-semibold mt-2">Anuncie aqui</p>
+                    <a href="#pacotes" class="text-blue-600 text-sm hover:underline">Saiba mais</a>
+                </div>
+
+                <!-- PACOTES DE ANÚNCIO (MONETIZAÇÃO) -->
+                <div id="pacotes" class="bg-white rounded-xl shadow-md p-5">
+                    <h3 class="text-xl font-bold text-center mb-4">💰 Anuncie e impulsione seu negócio</h3>
+                    <div class="space-y-4">
+                        <div class="border rounded-lg p-3 text-center hover:shadow transition">
+                            <h4 class="font-bold">Pacote Básico</h4>
+                            <p class="text-2xl font-extrabold text-blue-600">R$ 99<span class="text-sm font-normal">/mês</span></p>
+                            <ul class="text-sm text-gray-600 mt-2 space-y-1">
+                                <li>✔️ 1 banner no site</li>
+                                <li>✔️ 30 inserções de áudio/dia</li>
+                            </ul>
+                            <a href="#" class="mt-3 inline-block bg-blue-600 text-white px-4 py-1 rounded-full text-sm hover:bg-blue-700">Contratar</a>
+                        </div>
+                        <div class="border-2 border-blue-500 rounded-lg p-3 text-center relative">
+                            <div class="absolute -top-2 left-1/2 transform -translate-x-1/2 bg-blue-500 text-white text-xs px-2 rounded-full">Mais vendido</div>
+                            <h4 class="font-bold">Pacote Premium</h4>
+                            <p class="text-2xl font-extrabold text-blue-600">R$ 199<span class="text-sm font-normal">/mês</span></p>
+                            <ul class="text-sm text-gray-600 mt-2 space-y-1">
+                                <li>✔️ 3 banners no site</li>
+                                <li>✔️ 80 inserções de áudio/dia</li>
+                                <li>✔️ Vinheta personalizada</li>
+                            </ul>
+                            <a href="#" class="mt-3 inline-block bg-blue-600 text-white px-4 py-1 rounded-full text-sm hover:bg-blue-700">Contratar</a>
+                        </div>
+                    </div>
+                    <p class="text-center text-xs text-gray-500 mt-4">*Clique nos botões para pagar via Pix ou cartão (PayPal/Stripe)</p>
+                </div>
+
+                <!-- NEWSLETTER / CONTATO RÁPIDO -->
+                <div class="bg-gray-100 rounded-xl p-5">
+                    <h4 class="font-bold text-lg">Receba notícias no WhatsApp</h4>
+                    <p class="text-sm text-gray-600 mt-1">Envie "quero notícias" para (79) 98102-3554</p>
+                    <button class="mt-3 bg-green-600 text-white w-full py-2 rounded-lg hover:bg-green-700"><i class="fab fa-whatsapp mr-2"></i> Entrar no grupo</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer class="bg-gray-800 text-white mt-12 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2026 Sua Rádio Web - Todos os direitos reservados.</p>
+            <p class="text-sm text-gray-400 mt-2">Portal de notícias e rádio online 24h | Lagarto/SE</p>
+            <div class="flex justify-center space-x-6 mt-4">
+                <a href="#" class="hover:text-blue-400">Quem somos</a>
+                <a href="#" class="hover:text-blue-400">Anuncie</a>
+                <a href="#" class="hover:text-blue-400">Contato</a>
+                <a href="#" class="hover:text-blue-400">Política de privacidade</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
